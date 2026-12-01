@@ -6,7 +6,7 @@
 
 (() => {
   const $ = (id) => document.getElementById(id);
-  const VERSION = '1.2.1';
+  const VERSION = '1.3.0';
   const KEY = 'com.fedetrillo.fades.';
   const store = {
     get: (k) => { try { return JSON.parse(localStorage.getItem(KEY + k)); } catch { return null; } },

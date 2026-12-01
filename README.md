@@ -6,8 +6,7 @@ what does not sound and fades every new cut in the same click. Preview before yo
 one-click undo.
 
 <p>
-  <img src="docs/screenshot-dark.png" alt="Fades, dark theme" width="460">
-  <img src="docs/screenshot-grey.png" alt="Fades, grey theme" width="460">
+  <img src="docs/screenshot.png" alt="Fades" width="900">
 </p>
 <p><img src="docs/screenshot-strip.png" alt="Fades, Strip silence" width="460"></p>
 
